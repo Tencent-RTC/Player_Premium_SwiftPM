@@ -1,7 +1,7 @@
 // swift-tools-version:5.7
 // The swift-tools-version declares the minimum version of Swift required to build this package.
 //
-// Version: 13.6.0.21648
+// Version: 13.6.0.21659
 // Summary: TXLiteAVSDK_Player_Premium
 // Description: TXLiteAVSDK Player Premium is a playback component that enables you to integrate powerful video playback capabilities—comparable to
 // those of Tencent Video—using just a few lines of code.
@@ -24,18 +24,18 @@ let package = Package(
 
         .binaryTarget(
             name: "TXLiteAVSDK_Player_Premium",
-            url: "https://liteav.sdk.qcloud.com/download/spm/13.6/player_premium/13.6.0.21648/TXLiteAVSDK_Player_Premium.xcframework.zip",
-            checksum: "c4c0917b8119d202c22f86bc343675b66b72fbd30850b316bf9917b86017afdf"
+            url: "https://liteav.sdk.qcloud.com/download/spm/13.6/player_premium/13.6.0.21659/TXLiteAVSDK_Player_Premium.xcframework.zip",
+            checksum: "f9fe095a4b49cb4a7e010fb1e1ec61ed4585898b51e1b7263eaaf0b5202f5741"
         ),
         .binaryTarget(
             name: "TXFFmpeg",
-            url: "https://liteav.sdk.qcloud.com/download/spm/13.6/player_premium/13.6.0.21648/TXFFmpeg.xcframework.zip",
-            checksum: "53f89a30590f31cf9e5febe65178e23623f4008570a99d54491d67c4924bc394"
+            url: "https://liteav.sdk.qcloud.com/download/spm/13.6/player_premium/13.6.0.21659/TXFFmpeg.xcframework.zip",
+            checksum: "704eaf67e921a7b00da6e997c55b783d3cdefe10cc346f8467b24a6ab3cad9b6"
         ),
         .binaryTarget(
             name: "TXSoundTouch",
-            url: "https://liteav.sdk.qcloud.com/download/spm/13.6/player_premium/13.6.0.21648/TXSoundTouch.xcframework.zip",
-            checksum: "b2698a7e7087bc9454434b38031f79709001e06d0fd0457e36dc1e057ec73570"
+            url: "https://liteav.sdk.qcloud.com/download/spm/13.6/player_premium/13.6.0.21659/TXSoundTouch.xcframework.zip",
+            checksum: "15f33b9a53e5732773d80021d155cb10014df1534fdd8e0a5143a0b4e2751364"
         ),
         // ==================== Wrapper Target ====================
 
